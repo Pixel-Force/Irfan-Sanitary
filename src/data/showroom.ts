@@ -19,18 +19,18 @@ export function buildWhatsAppUrl(message: string): string {
 }
 
 export const IMAGES = {
-  heroShowroom: '/src/assets/images/hero_luxury_showroom_1798129981941.jpg',
-  aboutCollection: '/src/assets/images/about_sanitary_collection_1798129979822.jpg',
-  bathroomSuite: '/src/assets/images/bathroom_dream_suite_1798129981719.jpg',
-  kitchenSuite: '/src/assets/images/kitchen_modern_suite_1798129987744.jpg',
-  goldFaucet: '/src/assets/images/product_gold_faucet_1798129987186.jpg',
-  ceramicTiles: '/src/assets/images/product_ceramic_tiles_1798129982942.jpg',
-  kitchenHoods: '/src/assets/images/category_kitchen_hoods_1798133356229.jpg',
-  waterPlumbing: '/src/assets/images/category_water_plumbing_1798133354517.jpg',
-  bathroomCabinets: '/src/assets/images/category_bathroom_cabinets_1798133356893.jpg',
-  chinaItems: '/src/assets/images/category_china_items_1798133356495.jpg',
-  blackShower: '/src/assets/images/product_black_shower_1798133359333.jpg',
-  modernCommode: '/src/assets/images/product_modern_commode_1798133357799.jpg',
+  heroShowroom: './src/assets/images/hero_luxury_showroom_1798129981941.jpg',
+  aboutCollection: './src/assets/images/about_sanitary_collection_1798129979822.jpg',
+  bathroomSuite: './src/assets/images/bathroom_dream_suite_1798129981719.jpg',
+  kitchenSuite: './src/assets/images/kitchen_modern_suite_1798129987744.jpg',
+  goldFaucet: './src/assets/images/product_gold_faucet_1798129987186.jpg',
+  ceramicTiles: './src/assets/images/product_ceramic_tiles_1798129982942.jpg',
+  kitchenHoods: './src/assets/images/category_kitchen_hoods_1798133356229.jpg',
+  waterPlumbing: './src/assets/images/category_water_plumbing_1798133354517.jpg',
+  bathroomCabinets: './src/assets/images/category_bathroom_cabinets_1798133356893.jpg',
+  chinaItems: './src/assets/images/category_china_items_1798133356495.jpg',
+  blackShower: './src/assets/images/product_black_shower_1798133359333.jpg',
+  modernCommode: './src/assets/images/product_modern_commode_1798133357799.jpg',
 } as const;
 
 export type ArtVariant =
