@@ -1,0 +1,6 @@
+{
+  "name": "IRFAN Tiles, Sanitary & Ceramics",
+  "description": "Wholesale showroom in Gujranwala offering premium tiles, sanitary ware, bathroom fittings, vanities, and modern kitchen solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
